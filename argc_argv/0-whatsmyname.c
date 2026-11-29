@@ -1,12 +1,12 @@
 #include <stdio.h>
 #include "main.h"
 /**
- * main - prints the program name
- * @argc: argument count
- * @argv: argument vector
- *
- * Return: Always 0
- */
+* main - prints the program name
+* @argc: argument count
+* @argv: argument vector
+*
+* Return: Always 0
+*/
 int main(int argc, char *argv[])
 {
     (void)argc;
