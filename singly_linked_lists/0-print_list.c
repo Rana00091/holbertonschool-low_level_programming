@@ -1,11 +1,11 @@
 #include "lists.h"
 
 /**
-*
-* print_list - print the list
-* @h: the head of the nodes.
-*
-*Return: Node numbers
+ *
+ *print_list - print the list
+ *@h: the head of the nodes.
+ *
+ *Return: node numbers
 */
 size_t print_list(const list_t *h)
 {
@@ -19,11 +19,11 @@ size_t print_list(const list_t *h)
 		}
 		else
 		{
-			printf("[%u] %s\n", h->len , h->str);
+			printf("[%u] %s\n", h->len, h->str);
 		}
 		h = h->next;
 		count++;
 	}
 
-	return(count);
+	return (count);
 }
