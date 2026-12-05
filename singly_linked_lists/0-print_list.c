@@ -1,12 +1,11 @@
 #include "lists.h"
 
 /**
-*
-*print_list - print the list
-*@h: the head of the nodes.
-*
-*Return: node numbers
-*/
+ * print_list - prints all elements of a list
+ * @h: pointer to the head of the list
+ *
+ * Return: number of nodes
+ */
 size_t print_list(const list_t *h)
 {
 	size_t count = 0;
