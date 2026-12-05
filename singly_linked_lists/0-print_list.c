@@ -1,11 +1,11 @@
 #include "lists.h"
 
 /**
- *
- *print_list - print the list
- *@h: the head of the nodes.
- *
- *Return: node numbers
+*
+*print_list - print the list
+*@h: the head of the nodes.
+*
+*Return: node numbers
 */
 size_t print_list(const list_t *h)
 {
