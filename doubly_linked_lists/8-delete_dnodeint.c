@@ -1,13 +1,38 @@
 #include "lists.h"
 
 /**
- * add_dnodeint - adds a new node at the beginning
- * @head: pointer to the head of the list
- * @n: int to be inserted
+ * delete_dnodeint_at_index - Deletes a node at a given index
+ * @head: Pointer to the head of the list
+ * @index: Index of the node to delete
  *
- * Return: address of the new node, or NULL if it fails
+ * Return: 1 if successful, -1 if it fails
  */
 int delete_dnodeint_at_index(dlistint_t **head, unsigned int index)
 {
+	dlistint_t *current;
+	unsigned int i;
 
+	if (head == NULL || *head == NULL)
+		return (-1);
+
+	current = *head;
+
+	for (i = 0; i < index; i++)
+	{
+		if (current->next == NULL)
+			return (-1);
+		current = current->next;
+	}
+
+	if (current->prev != NULL)
+		current->prev->next = current->next;
+	else
+		*head = current->next;
+
+	if (current->next != NULL)
+		current->next->prev = current->prev;
+
+	free(current);
+
+	return (1);
 }
