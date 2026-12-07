@@ -3,7 +3,7 @@
 /**
  * add_node - adds a new node at the beginning
  * @head: pointer to the head of the list
- * @str: string to duplicate
+ * @n: int to be inserted
  *
  * Return: address of the new node, or NULL if it fails
  */
