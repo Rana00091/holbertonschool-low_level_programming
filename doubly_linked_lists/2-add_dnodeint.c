@@ -1,7 +1,7 @@
 #include "lists.h"
 
 /**
- * add_node - adds a new node at the beginning
+ * add_dnodeint - adds a new node at the beginning
  * @head: pointer to the head of the list
  * @n: int to be inserted
  *
