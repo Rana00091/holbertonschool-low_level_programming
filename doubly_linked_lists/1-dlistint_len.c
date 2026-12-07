@@ -1,7 +1,7 @@
 #include "lists.h"
 
 /**
- * list_len - count all elements of a list
+ * dlistint_len - count all elements of a list
  * @h: pointer to the head of the list
  *
  * Return: Length of list
