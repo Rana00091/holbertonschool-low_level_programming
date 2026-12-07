@@ -1,12 +1,4 @@
-#include "lists.h"
 
-/**
- * add_node - adds a new node at the beginning
- * @head: pointer to the head of the list
- * @str: string to duplicate
- *
- * Return: address of the new node, or NULL if it fails
- */
 list_t *add_node(list_t **head, const char *str)
 {
 	list_t *new_node;
