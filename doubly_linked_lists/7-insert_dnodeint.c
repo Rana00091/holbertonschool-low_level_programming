@@ -22,7 +22,7 @@ dlistint_t *insert_dnodeint_at_index(dlistint_t **h, unsigned int idx, int n)
 	if (idx == dlistint_len(*h))
 		return (add_dnodeint_end(h, n));
 
-	current = get_dnodeint_at_index(h, n);
+	current = get_dnodeint_at_index(*h, n);
 
 	if (current == NULL)
 		return (NULL);
