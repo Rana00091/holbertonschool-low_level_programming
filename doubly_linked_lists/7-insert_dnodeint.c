@@ -1,17 +1,19 @@
 #include "lists.h"
 
 /**
- * add_dnodeint - adds a new node at any giving index
+ * insert_dnodeint_at_index - inserts a node at a given index
  * @h: pointer to a pointer to the head of the list
- * @idx: int to placment
- * @n: int to be inserted
+ * @idx: index where the node is inserted
+ * @n: integer to be inserted
  *
  * Return: address of the new node, or NULL if it fails
  */
-dlistint_t *insert_dnodeint_at_index(dlistint_t **h, unsigned int idx, int n)
+dlistint_t *insert_dnodeint_at_index(dlistint_t **h,
+				     unsigned int idx, int n)
 {
 	dlistint_t *new_node;
 	dlistint_t *current;
+	unsigned int count = 0;
 
 	if (idx == 0)
 		return (add_dnodeint(h, n));
@@ -19,13 +21,20 @@ dlistint_t *insert_dnodeint_at_index(dlistint_t **h, unsigned int idx, int n)
 	if (*h == NULL)
 		return (NULL);
 
-	if (idx == dlistint_len(*h))
-		return (add_dnodeint_end(h, n));
+	current = *h;
 
-	current = get_dnodeint_at_index(*h, n);
+	while (current != NULL && count < idx)
+	{
+		current = current->next;
+		count++;
+	}
 
 	if (current == NULL)
+	{
+		if (count == idx)
+			return (add_dnodeint_end(h, n));
 		return (NULL);
+	}
 
 	new_node = malloc(sizeof(dlistint_t));
 	if (new_node == NULL)
@@ -38,5 +47,5 @@ dlistint_t *insert_dnodeint_at_index(dlistint_t **h, unsigned int idx, int n)
 	current->prev->next = new_node;
 	current->prev = new_node;
 
-	return (new_node);	
+	return (new_node);
 }
