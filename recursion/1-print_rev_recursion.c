@@ -12,6 +12,7 @@ void _print_rev_recursion(char *s)
 	{
 		return;
 	}
-	_putchar(*s);
 	_print_rev_recursion(s + 1);
+	_putchar(*s);
+
 }
